@@ -62,12 +62,12 @@ After the import, the words will NOT show up in the List!!!
 
 ### Importing via Text field
 
-With Version 1.10 there is a Textarea where you can paste a word list
+With Version 3.0 there is a Textarea where you can paste a word list
 
 
 ### Exporting via Text field
 
-You also can export the Words to that Textarea to insert the words to a Spreadsheet. But this might be done with a Computer which is also connected to the internet via Cable. To have an internet connection while connected to the Hacker Wi-Fi.
+You also can export the Words to that Textarea to insert the words into a Spreadsheet. But this might be done with a Computer which is also connected to the internet via Cable. To have an internet connection while connected to the Hacker Wi-Fi.
 
 
 ### Importing Settings
@@ -189,7 +189,7 @@ NOTE: The SSIDs can be only 30 Characters long!
 
 ## Send SSID on startup
 
-With Version 1.9, there is the option to send a Wi-Fi directly after the start of the device.
+With Version 3.0 there is the option to send a Wi-Fi directly after the start of the device.
 
 The device will then vibrate 4 times when it starts sending. You can enable this feature in Settings and also enter a Wi-Fi name to send.
 
@@ -288,7 +288,7 @@ If turned on this enables the 'Glitch' reveal whereby
 
 ### Reveal delay
 
-The number of seconds after pressing the "Wi-Fi" section on the screen, before the glitch will start. Since V1.12 if the delay is set to more than 3 seconds you will be secretly notified when the glitch is about to start. 3 seconds before the reveal begins, a new Wi-Fi network will appear at the top of the list called Netgear321. This allows you to time a magic moment to the reveal.
+The number of seconds after pressing the "Wi-Fi" section on the screen, before the glitch starts. Since V1.12 if the delay is set to more than 3 seconds you will be secretly notified when the glitch is about to start. 3 seconds before the reveal begins, a new Wi-Fi network will appear at the top of the list called Netgear321. This allows you to time a magic moment to the reveal.
 
 
 ### Broadcast delay
@@ -298,7 +298,7 @@ Time to wait for seconds before broadcasting the SSID after pressing 'Emergency'
 
 ### Broadcast vibration
 
-Time to vibrate before the start of broadcasting. Must be smaller than Broadcast delay
+Time to vibrate before the start of broadcasting. Must be smaller than the Broadcast delay
 
 
 ### Reverse words for language
