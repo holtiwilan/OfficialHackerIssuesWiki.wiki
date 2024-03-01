@@ -1,6 +1,4 @@
-Welcome to the OpenSourceHackerMagicDevice wiki!
-# Tipping Jar
-If you appreciate my work, maybe you Tip me a coffee https://www.paypal.com/paypalme/TimHolzhausen
+# Welcome to the Hacker Wiki!
 
 # IMPORTANT
 iPhone Users:
