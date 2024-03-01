@@ -225,15 +225,7 @@ If enabled, the Device will vibrate twice when the setup is done, and you can co
 
 
 ## Modes & Features
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
-
-
+![settings_modes_features](https://github.com/holtiwilan/OfficialHackerIssuesWiki/assets/5494069/2939da32-79cd-4858-b463-cf38235e2c27)
 
 ### Booktest Mode
 
@@ -271,14 +263,7 @@ The Wi-Fi Name to send if send Wi-Fi on Startup is enabled
 
 
 ## Reveal Settings
-
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.png "image_tooltip")
-
+![settings_reveal](https://github.com/holtiwilan/OfficialHackerIssuesWiki/assets/5494069/267c4459-7868-46ed-a763-0dbfb25125c3)
 
 
 ### Multichannel Broadcasting
@@ -327,15 +312,7 @@ Ex: "Queen of Hearts" will become "Hearts of Queen"
 
 
 ## Input Settings
-
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image4.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image4.png "image_tooltip")
-
-
+![settings_input](https://github.com/holtiwilan/OfficialHackerIssuesWiki/assets/5494069/68a4f639-610f-45bd-91b0-0a6fe9969378)
 
 ### HID input
 
@@ -387,13 +364,7 @@ To just send one vibration as a thumper, use the letter 2 for a short or the let
 
 
 ## Gui Settings
-
-
-
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image5.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image5.png "image_tooltip")
+![Screenshot 2024-03-01 110752](https://github.com/holtiwilan/OfficialHackerIssuesWiki/assets/5494069/367e5e8a-3ca5-4f6e-a47f-ce02dda01c58)
 
 
 Change the Look of the PIN Entry
