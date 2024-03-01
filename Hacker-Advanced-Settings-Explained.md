@@ -205,15 +205,7 @@ You then can use it as normal.
 
 
 ## General Settings
-
-
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.png "image_tooltip")
-
-
+![Screenshot 2024-02-29 150607](https://github.com/holtiwilan/OfficialHackerIssuesWiki/assets/5494069/982d4b93-62d8-44ed-b57e-7d16e9708253)
 
 ### Device Name
 
